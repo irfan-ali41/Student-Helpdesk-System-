@@ -53,14 +53,15 @@ Compile the program:
 javac Main.java
 
 Run the program:
-
 java Main
 
 👥 Project Members
 
-Name| Roll Number
-Irfan Ali| 2K26/CSM/41
-Khadim Hussain| 2K26/CSM/51
+Name : Irfan Ali
+Roll No:  2K26/CSM/41
+
+Name : Khadim Hussain
+Roll No:  2K26/CSM/51
 
 🎯 Project Purpose
 
